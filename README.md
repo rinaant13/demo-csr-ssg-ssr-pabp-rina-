@@ -1,4 +1,4 @@
-# BrewLog 🛒☕
+# Rina Natalia 🛒
 
 A modern product & recipe discovery web application built with **Next.js 14**, demonstrating SSG, SSR, and CSR rendering strategies with a beautiful Espresso & Cool Blue design palette.
 

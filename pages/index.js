@@ -54,7 +54,7 @@ export default function Home({ featuredProducts }) {
           <div className={styles.blob2} />
           <div className={styles.heroCard}>
             <div className={styles.heroCardInner}>
-              <span style={{ fontSize: 64 }}>✨</span>
+              <span style={{ fontSize: 64 }}>🛍️</span>
               <h3>Produk Terpilih</h3>
               <p>Produk pilihan terbaik untuk Anda</p>
             </div>
