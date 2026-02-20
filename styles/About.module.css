@@ -1,0 +1,110 @@
+.page { padding: 64px 0 80px; }
+
+.hero {
+  max-width: 680px;
+  margin: 0 auto 64px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: var(--espresso);
+  line-height: 1.15;
+}
+
+.desc {
+  font-size: 16px;
+  color: var(--text-mid);
+  line-height: 1.8;
+}
+
+.techGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 64px;
+}
+
+.techCard {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+  display: flex;
+  gap: 12px;
+  transition: var(--transition);
+}
+.techCard:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+
+.techIcon { font-size: 24px; flex-shrink: 0; }
+
+.techCard h3 { font-size: 14px; font-weight: 600; color: var(--espresso); margin-bottom: 4px; font-family: 'DM Sans', sans-serif; }
+.techCard p { font-size: 12px; color: var(--text-light); line-height: 1.5; }
+
+.renderingSection {
+  margin-bottom: 48px;
+}
+.renderingSection h2 { font-size: 1.8rem; color: var(--espresso); margin-bottom: 24px; }
+
+.renderGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.renderCard {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: var(--shadow);
+  border-top: 4px solid;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.renderCard h3 { font-size: 1.4rem; font-family: 'Playfair Display', serif; }
+
+.pageList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.pageList li code {
+  background: var(--glacier);
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 13px;
+  color: var(--espresso);
+}
+.renderCard p { font-size: 13px; color: var(--text-mid); line-height: 1.7; }
+
+.apiSection h2 { font-size: 1.8rem; color: var(--espresso); margin-bottom: 20px; }
+
+.apiCard {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 32px;
+  box-shadow: var(--shadow);
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+.apiIcon { font-size: 40px; flex-shrink: 0; }
+.apiCard h3 { font-size: 1.2rem; color: var(--espresso); margin-bottom: 8px; }
+.apiCard p { font-size: 14px; color: var(--text-mid); line-height: 1.7; margin-bottom: 12px; }
+.apiLink { color: var(--chambray); font-weight: 600; font-size: 14px; }
+.apiLink:hover { text-decoration: underline; }
+
+@media (max-width: 1024px) { .techGrid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 768px) {
+  .renderGrid { grid-template-columns: 1fr; }
+  .techGrid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 480px) {
+  .techGrid { grid-template-columns: 1fr; }
+}
